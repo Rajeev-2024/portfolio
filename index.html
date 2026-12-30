@@ -1,70 +1,68 @@
 <!doctype html>
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>A Rajeev portfolio</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Manrope:wght@400;500;600;800&display=swap">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>A Rajeev portfolio</title>
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Manrope:wght@400;500;600;800&display=swap"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="wrap">
+                <b>A Rajeev</b>
+                <div>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#journey">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
 
-    <header>
-        <nav class="wrap">
-            <b>A Rajeev</b>
-            <div>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#journey">Education</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- Hero -->
-        <section class="hero">
-            <div class="giant" aria-hidden="true">Rajeev</div>
-            <div class="wrap hgrid">
-                <div class="intro">
-                    <h1>Full-Stack Developer</h1>
-                    <p>I build web applications with Python, FastAPI and React.js, from database design to a live product.</p>
-                    <div class="row">
-                        <a class="btn solid" href="#projects">Explore My Work</a>
-                        <a class="btn" href="#about">About Me</a>
-                        <a class="btn" href="A_Rajeev_Resume.pdf" download>Download resume</a>
+        <main>
+            <!-- Hero -->
+            <section class="hero">
+                <div class="giant" aria-hidden="true">Rajeev</div>
+                <div class="wrap hgrid">
+                    <div class="intro">
+                        <h1>Full-Stack Developer</h1>
+                        <p>I build web applications with Python, FastAPI and React.js, from database design to a live product.</p>
+                        <div class="row">
+                            <a class="btn solid" href="#projects">Explore My Work</a>
+                            <a class="btn" href="#about">About Me</a>
+                            <a class="btn" href="A_Rajeev_Resume.pdf" download>Download resume</a>
+                        </div>
                     </div>
-                </div>
-                <div class="stage" data-video="videos/hero.mp4">
-                    <div class="me" role="img" aria-label="A Rajeev"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About -->
-        <section id="about">
-            <div class="wrap duo">
-                <div class="stage" data-video="videos/about.mp4">
-                    <div class="me" role="img" aria-label="A Rajeev"></div>
-                </div>
-                <div class="rv">
-                    <h2>About me</h2>
-                    <p class="big">I enjoy taking an application from an idea to a live, working product.</p>
-                    <p class="mute">I’m an MCA graduate from Hyderabad, looking for an entry-level Full-Stack Developer role. My projects cover database design, secure APIs and responsive interfaces. I’m eager to learn, work with a team and grow through real engineering work.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section id="skills">
-            <div class="wrap">
-                <h2 class="rv">Skills</h2>
-                <div class="skillgrid">
-                    <div class="stage">
+                    <div class="stage" data-video="videos/hero.mp4">
                         <div class="me" role="img" aria-label="A Rajeev"></div>
                     </div>
+                </div>
+            </section>
+
+            <!-- About -->
+            <section id="about">
+                <div class="wrap">
+                    <div class="about rv">
+                        <h2>About me</h2>
+                        <p class="big">I enjoy taking an application from an idea to a live, working product.</p>
+                        <p class="mute">
+                            I’m an MCA graduate from Hyderabad, looking for an entry-level Full-Stack Developer role. My projects cover
+                            database design, secure APIs and responsive interfaces. I’m eager to learn, work with a team and grow through
+                            real engineering work.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section id="skills">
+                <div class="wrap">
+                    <h2 class="rv">Skills</h2>
                     <dl class="skills">
                         <div>
                             <dt>Languages</dt>
@@ -92,287 +90,274 @@
                         </div>
                     </dl>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Projects -->
-        <section id="projects">
-            <div class="wrap">
-                <div class="head">
+            <!-- Projects -->
+            <section id="projects">
+                <div class="wrap">
                     <h2 class="rv">Projects</h2>
-                    <div class="stage guide">
-                        <div class="me" role="img" aria-label="A Rajeev"></div>
-                    </div>
-                </div>
 
-                <article class="scene">
+                    <article class="project rv">
+                        <div>
+                            <h3>PatientFlow</h3>
+                            <p class="mute">Healthcare queue and appointment system</p>
+                            <ul class="pts">
+                                <li>Separate dashboards for admin, reception, doctor and patient</li>
+                                <li>Row-level locking so two patients can never book the same slot</li>
+                                <li>JWT, bcrypt and role-based access control</li>
+                                <li>Priority token queue with live updates through WebSockets</li>
+                                <li>pytest tests, GitHub Actions CI and Docker</li>
+                            </ul>
+                            <ul class="tags">
+                                <li>Python</li>
+                                <li>FastAPI</li>
+                                <li>MySQL</li>
+                                <li>React.js</li>
+                                <li>Docker</li>
+                            </ul>
+                            <div class="links">
+                                <a href="https://patientflow-healthcare-queue-system.vercel.app/login" target="_blank" rel="noopener"
+                                    >Live demo</a
+                                >
+                                <a href="https://github.com/Rajeev-2024/patientflow-healthcare-queue-system" target="_blank" rel="noopener"
+                                    >GitHub code</a
+                                >
+                            </div>
+                        </div>
+                        <img
+                            class="shot"
+                            src="images/patientflow.png"
+                            alt="PatientFlow doctor console"
+                            loading="lazy"
+                        />
+                    </article>
+
+                    <article class="project rv">
+                        <div>
+                            <h3>CodeViva</h3>
+                            <p class="mute">
+                                AI code interview practice. It asks questions about your Python code and reviews each answer with the Groq
+                                LLM API.
+                            </p>
+                            <ul class="tags">
+                                <li>Python</li>
+                                <li>Django</li>
+                                <li>Groq API</li>
+                                <li>SQLite</li>
+                            </ul>
+                            <div class="links">
+                                <a href="https://codeviva-ii5w.onrender.com" target="_blank" rel="noopener">Live demo</a>
+                                <a href="https://github.com/Rajeev-2024/CodeViva" target="_blank" rel="noopener">GitHub code</a>
+                            </div>
+                        </div>
+                        <img class="shot" src="images/codeviva.png" alt="CodeViva question and AI feedback" loading="lazy" />
+                    </article>
+
+                    <article class="project rv">
+                        <div>
+                            <h3>Movie Ticket Booking</h3>
+                            <p class="mute">
+                                Search movies, filter by genre, choose a showtime and seats, and confirm. The summary updates as you select.
+                            </p>
+                            <ul class="tags">
+                                <li>React.js</li>
+                                <li>JavaScript</li>
+                                <li>CSS3</li>
+                                <li>JSON</li>
+                            </ul>
+                            <div class="links">
+                                <a href="https://rajeev-2024.github.io/movie-ticket-booking" target="_blank" rel="noopener">Live demo</a>
+                                <a href="https://github.com/Rajeev-2024/movie-ticket-booking" target="_blank" rel="noopener">GitHub code</a>
+                            </div>
+                        </div>
+                        <img
+                            class="shot"
+                            src="images/movie-booking.png"
+                            alt="Movie seat selection"
+                            loading="lazy"
+                        />
+                    </article>
+
+                    <article class="project rv">
+                        <div>
+                            <h3>HomeSync</h3>
+                            <p class="mute">A smart home dashboard to control lights and fans room by room.</p>
+                            <ul class="tags">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <div class="links">
+                                <a href="https://rajeev-2024.github.io/homesync-smart-home-dashboard" target="_blank" rel="noopener"
+                                    >Live demo</a
+                                >
+                                <a href="https://github.com/Rajeev-2024/homesync-smart-home-dashboard" target="_blank" rel="noopener"
+                                    >GitHub code</a
+                                >
+                            </div>
+                        </div>
+                        <img
+                            class="shot"
+                            src="images/homesync.png"
+                            alt="HomeSync dashboard"
+                            loading="lazy"
+                        />
+                    </article>
+
+                    <article class="project rv">
+                        <div>
+                            <h3>Market News Analyzer</h3>
+                            <p class="mute">
+                                Scrapes market headlines and uses an LLM for sentiment analysis, short summaries and finance Q&amp;A.
+                            </p>
+                            <ul class="tags">
+                                <li>Django</li>
+                                <li>Groq API</li>
+                                <li>BeautifulSoup</li>
+                                <li>Tailwind CSS</li>
+                            </ul>
+                            <div class="links">
+                                <a href="https://github.com/Rajeev-2024/market-news-analyzer-using-llm" target="_blank" rel="noopener"
+                                    >GitHub code</a
+                                >
+                            </div>
+                        </div>
+                        <img
+                            class="shot"
+                            src="images/market-news.png"
+                            alt="Market News Analyzer home page"
+                            loading="lazy"
+                        />
+                    </article>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section id="journey">
+                <div class="wrap">
+                    <h2 class="rv">Education and experience</h2>
+                    <dl class="edu">
+                        <div>
+                            <dt>2024 – 2026</dt>
+                            <dd><b>Master of Computer Applications</b>AV College of Arts, Science &amp; Commerce, Liberty</dd>
+                            <span>77%</span>
+                        </div>
+                        <div>
+                            <dt>2021 – 2023</dt>
+                            <dd><b>B.Sc. Computer Science</b>Prathibha Degree College, Kukatpally</dd>
+                            <span>91%</span>
+                        </div>
+                        <div>
+                            <dt>2019 – 2021</dt>
+                            <dd><b>Intermediate (MPC)</b>Sri Gayatri Junior College, Kukatpally</dd>
+                            <span>95%</span>
+                        </div>
+                        <div>
+                            <dt>2019</dt>
+                            <dd><b>SSC</b>Pancha Sheela High School, Moosapet</dd>
+                            <span>87%</span>
+                        </div>
+                    </dl>
+                    <h3 class="sub">Internship</h3>
+                    <p>Foundations of AI Internship, April to May 2025. Microsoft initiative by Edunet Foundation with AICTE.</p>
+                    <h3 class="sub">Certification</h3>
+                    <p>Python Full Stack Development, Innomatics Institute, JNTU.</p>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact">
+                <div class="wrap">
                     <div class="rv">
-                        <h3>PatientFlow</h3>
-                        <p class="mute">Healthcare queue and appointment system</p>
-                        <ul class="pts">
-                            <li>Separate dashboards for admin, reception, doctor and patient</li>
-                            <li>Row-level locking so two patients can never book the same slot</li>
-                            <li>JWT, bcrypt and role-based access control</li>
-                            <li>Priority token queue with live updates through WebSockets</li>
-                            <li>pytest tests, GitHub Actions CI and Docker</li>
-                        </ul>
-                        <ul class="tags">
-                            <li>Python</li>
-                            <li>FastAPI</li>
-                            <li>MySQL</li>
-                            <li>React.js</li>
-                            <li>Docker</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://patientflow-healthcare-queue-system.vercel.app/login" target="_blank" rel="noopener">Live demo</a>
-                            <a href="https://github.com/Rajeev-2024/patientflow-healthcare-queue-system" target="_blank" rel="noopener">GitHub code</a>
-                        </div>
-                    </div>
-
-                    <div class="demo">
-                        <h3>Try the priority queue</h3>
-                        <p><small>A small example with sample tokens. Emergency goes first, then Senior, then Normal.</small></p>
-                        <div class="row">
-                            <button class="btn" data-add="Normal">Add Normal</button>
-                            <button class="btn" data-add="Senior">Add Senior</button>
-                            <button class="btn" data-add="Emergency">Add Emergency</button>
+                        <h2>Let’s work together.</h2>
+                        <p class="mute lead">I’d be glad to hear about developer openings.</p>
+                        <div class="contact">
+                            <p>Email: <a href="mailto:akinapallyraj20@gmail.com" id="mail">akinapallyraj20@gmail.com</a></p>
+                            <p><a href="https://linkedin.com/in/a-rajeev-72a9023ba" target="_blank" rel="noopener">LinkedIn</a></p>
+                            <p><a href="https://github.com/Rajeev-2024" target="_blank" rel="noopener">GitHub</a></p>
+                            <p class="mute">Hyderabad, India</p>
                         </div>
                         <div class="row">
-                            <button class="btn solid" id="call">Call next</button>
+                            <button class="btn solid" id="copy">Copy email address</button>
                         </div>
-                        <p style="margin-top: 14px">Now serving</p>
-                        <div class="now" id="now" aria-live="polite">—</div>
-                        <ol class="queue" id="queue"></ol>
-                    </div>
-                </article>
-
-                <article class="item rv">
-                    <h3>CodeViva</h3>
-                    <div>
-                        <p class="mute">AI code interview practice. It asks questions about your Python code and reviews each answer with the Groq LLM API.</p>
-                        <ul class="tags">
-                            <li>Python</li>
-                            <li>Django</li>
-                            <li>Groq API</li>
-                            <li>SQLite</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://codeviva-ii5w.onrender.com" target="_blank" rel="noopener">Live demo</a>
-                            <a href="https://github.com/Rajeev-2024/CodeViva" target="_blank" rel="noopener">GitHub code</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item rv">
-                    <h3>Movie Ticket Booking</h3>
-                    <div>
-                        <p class="mute">Search movies, filter by genre, choose a showtime and seats, and confirm. The summary updates as you select.</p>
-                        <ul class="tags">
-                            <li>React.js</li>
-                            <li>JavaScript</li>
-                            <li>CSS3</li>
-                            <li>JSON</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://rajeev-2024.github.io/movie-ticket-booking" target="_blank" rel="noopener">Live demo</a>
-                            <a href="https://github.com/Rajeev-2024/movie-ticket-booking" target="_blank" rel="noopener">GitHub code</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item rv">
-                    <h3>HomeSync</h3>
-                    <div>
-                        <p class="mute">A smart home dashboard to control lights and fans room by room.</p>
-                        <ul class="tags">
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>JavaScript</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://rajeev-2024.github.io/homesync-smart-home-dashboard" target="_blank" rel="noopener">Live demo</a>
-                            <a href="https://github.com/Rajeev-2024/homesync-smart-home-dashboard" target="_blank" rel="noopener">GitHub code</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="item rv">
-                    <h3>Market News Analyzer</h3>
-                    <div>
-                        <p class="mute">Scrapes market headlines and uses an LLM for sentiment analysis, short summaries and finance Q&amp;A.</p>
-                        <ul class="tags">
-                            <li>Django</li>
-                            <li>Groq API</li>
-                            <li>BeautifulSoup</li>
-                            <li>Tailwind CSS</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://github.com/Rajeev-2024/market-news-analyzer-using-llm" target="_blank" rel="noopener">GitHub code</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section id="journey">
-            <div class="wrap">
-                <h2 class="rv">Education and experience</h2>
-                <dl class="edu">
-                    <div>
-                        <dt>2024 – 2026</dt>
-                        <dd><b>Master of Computer Applications</b>AV College of Arts, Science &amp; Commerce, Liberty</dd>
-                        <span>77%</span>
-                    </div>
-                    <div>
-                        <dt>2021 – 2023</dt>
-                        <dd><b>B.Sc. Computer Science</b>Prathibha Degree College, Kukatpally</dd>
-                        <span>91%</span>
-                    </div>
-                    <div>
-                        <dt>2019 – 2021</dt>
-                        <dd><b>Intermediate (MPC)</b>Sri Gayatri Junior College, Kukatpally</dd>
-                        <span>95%</span>
-                    </div>
-                    <div>
-                        <dt>2019</dt>
-                        <dd><b>SSC</b>Pancha Sheela High School, Moosapet</dd>
-                        <span>87%</span>
-                    </div>
-                </dl>
-                <h3 class="sub">Internship</h3>
-                <p>Foundations of AI Internship, April to May 2025. Microsoft initiative by Edunet Foundation with AICTE.</p>
-                <h3 class="sub">Certification</h3>
-                <p>Python Full Stack Development, Innomatics Institute, JNTU.</p>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="close">
-            <div class="wrap duo">
-                <div class="copy rv">
-                    <h2>Let’s work together.</h2>
-                    <p class="mute" style="margin-top: 20px">I’d be glad to hear about developer openings.</p>
-                    <div class="contact">
-                        <p>Email: <a href="mailto:akinapallyraj20@gmail.com" id="mail">akinapallyraj20@gmail.com</a></p>
-                        <p><a href="https://linkedin.com/in/a-rajeev-72a9023ba" target="_blank" rel="noopener">LinkedIn</a></p>
-                        <p><a href="https://github.com/Rajeev-2024" target="_blank" rel="noopener">GitHub</a></p>
-                        <p class="mute">Hyderabad, India</p>
-                    </div>
-                    <div class="row">
-                        <button class="btn solid" id="copy">Copy email address</button>
                     </div>
                 </div>
-                <div class="stage">
-                    <div class="me" role="img" aria-label="A Rajeev"></div>
-                </div>
-            </div>
-        </section>
+            </section>
+        </main>
 
-    </main>
+        <footer>
+            <div class="wrap">© 2026 A Rajeev</div>
+        </footer>
 
-    <footer>
-        <div class="wrap">© 2026 A Rajeev</div>
-    </footer>
-
-    <script>
-        (() => {
-            // Priority queue demo
-            const rank = { Emergency: 0, Senior: 1, Normal: 2 };
-            const list = document.getElementById('queue');
-            const now = document.getElementById('now');
-            let number = 100;
-            let queue = [];
-
-            const draw = () => {
-                const rows = queue.slice(0, 5).map(t =>
-                    `<li><span>Token ${t.number}</span><span class="${t.type}">${t.type}</span></li>`
-                );
-                if (queue.length > 5) rows.push(`<li>${queue.length - 5} more waiting</li>`);
-                if (!queue.length) rows.push('<li>Queue is empty</li>');
-                list.innerHTML = rows.join('');
-            };
-
-            const add = type => {
-                queue.push({ number: ++number, type });
-                queue.sort((a, b) => rank[a.type] - rank[b.type] || a.number - b.number);
-                draw();
-            };
-
-            ['Normal', 'Normal', 'Senior'].forEach(add);
-
-            document.querySelectorAll('[data-add]').forEach(button => {
-                button.onclick = () => add(button.dataset.add);
-            });
-
-            document.getElementById('call').onclick = () => {
-                const token = queue.shift();
-                now.textContent = token ? 'Token ' + token.number : '—';
-                draw();
-            };
-
-            // Copy email button
-            const copy = document.getElementById('copy');
-            copy.onclick = () => {
-                const mail = document.getElementById('mail');
-                const select = () => {
-                    getSelection().selectAllChildren(mail);
-                    copy.textContent = 'Email selected, copy it';
+        <script>
+            (() => {
+                // Copy email button
+                const copy = document.getElementById("copy");
+                copy.onclick = () => {
+                    const mail = document.getElementById("mail");
+                    const select = () => {
+                        getSelection().selectAllChildren(mail);
+                        copy.textContent = "Email selected, copy it";
+                    };
+                    if (navigator.clipboard) {
+                        navigator.clipboard.writeText(mail.textContent).then(() => (copy.textContent = "Email copied"), select);
+                    } else {
+                        select();
+                    }
                 };
-                if (navigator.clipboard) {
-                    navigator.clipboard.writeText(mail.textContent)
-                        .then(() => copy.textContent = 'Email copied', select);
-                } else {
-                    select();
+            })();
+
+            (() => {
+                const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+                // Reveal sections while scrolling
+                if (!calm && "IntersectionObserver" in window) {
+                    document.documentElement.classList.add("js");
+                    const observer = new IntersectionObserver(
+                        (entries) => {
+                            entries.forEach((entry) => {
+                                if (entry.isIntersecting) {
+                                    entry.target.classList.add("in");
+                                    observer.unobserve(entry.target);
+                                }
+                            });
+                        },
+                        { rootMargin: "0px 0px -8% 0px" },
+                    );
+                    document.querySelectorAll(".rv").forEach((el) => observer.observe(el));
                 }
-            };
-        })();
 
-        (() => {
-            const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-            // Reveal sections while scrolling
-            if (!calm && 'IntersectionObserver' in window) {
-                document.documentElement.classList.add('js');
-                const observer = new IntersectionObserver(entries => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('in');
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, { rootMargin: '0px 0px -8% 0px' });
-                document.querySelectorAll('.rv').forEach(el => observer.observe(el));
-            }
-
-            // Videos load only when near, and play only when visible
-            document.querySelectorAll('[data-video]').forEach(box => {
-                let video;
-                new IntersectionObserver(([entry]) => {
-                    if (entry.isIntersecting && !video) {
-                        video = document.createElement('video');
-                        Object.assign(video, {
-                            src: box.dataset.video,
-                            muted: true,
-                            loop: true,
-                            playsInline: true,
-                            preload: 'auto'
-                        });
-                        video.hidden = true;
-                        video.onloadeddata = () => {
-                            video.hidden = false;
-                            box.querySelector('.me').hidden = true;
-                        };
-                        video.onerror = () => video.remove();
-                        box.append(video);
-                    }
-                    if (video) {
-                        if (entry.intersectionRatio > 0.4 && !calm) video.play().catch(() => {});
-                        else video.pause();
-                    }
-                }, { threshold: [0, 0.4, 0.6] }).observe(box);
-            });
-        })();
-    </script>
-</body>
+                // Videos load only when near, and play only when visible
+                document.querySelectorAll("[data-video]").forEach((box) => {
+                    let video;
+                    new IntersectionObserver(
+                        ([entry]) => {
+                            if (entry.isIntersecting && !video) {
+                                video = document.createElement("video");
+                                Object.assign(video, {
+                                    src: box.dataset.video,
+                                    muted: true,
+                                    loop: true,
+                                    playsInline: true,
+                                    preload: "auto",
+                                });
+                                video.hidden = true;
+                                video.onloadeddata = () => {
+                                    video.hidden = false;
+                                    box.querySelector(".me").hidden = true;
+                                };
+                                video.onerror = () => video.remove();
+                                box.append(video);
+                            }
+                            if (video) {
+                                if (entry.intersectionRatio > 0.4 && !calm) video.play().catch(() => {});
+                                else video.pause();
+                            }
+                        },
+                        { threshold: [0, 0.4, 0.6] },
+                    ).observe(box);
+                });
+            })();
+        </script>
+    </body>
 </html>
